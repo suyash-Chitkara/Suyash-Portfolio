@@ -1,0 +1,101 @@
+
+> suyash-portfolio@0.1.0 build
+> next build
+
+ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\sharm\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\sharm\.gemini\antigravity\scratch\suyash-portfolio\package-lock.json
+
+Γû▓ Next.js 16.2.1 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 4 errors:
+./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1
+Export Github doesn't exist in target module
+  3 | import { motion } from "framer-motion";
+  4 | import { portfolioData } from "../data";
+> 5 | import { Github, Linkedin, Mail, FileText } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function Hero() {
+  8 |   const { name, role, summary, github, linkedin, email } = portfolioData.basics;
+
+The export Github was not found in module [project]/.gemini/antigravity/scratch/suyash-portfolio/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/app/page.tsx
+
+
+./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1
+Export Github doesn't exist in target module
+  3 | import { motion } from "framer-motion";
+  4 | import { portfolioData } from "../data";
+> 5 | import { Github, Linkedin, Mail, FileText } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function Hero() {
+  8 |   const { name, role, summary, github, linkedin, email } = portfolioData.basics;
+
+The export Github was not found in module [project]/.gemini/antigravity/scratch/suyash-portfolio/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/app/page.tsx
+
+
+./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1
+Export Linkedin doesn't exist in target module
+  3 | import { motion } from "framer-motion";
+  4 | import { portfolioData } from "../data";
+> 5 | import { Github, Linkedin, Mail, FileText } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function Hero() {
+  8 |   const { name, role, summary, github, linkedin, email } = portfolioData.basics;
+
+The export Linkedin was not found in module [project]/.gemini/antigravity/scratch/suyash-portfolio/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/app/page.tsx
+
+
+./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1
+Export Linkedin doesn't exist in target module
+  3 | import { motion } from "framer-motion";
+  4 | import { portfolioData } from "../data";
+> 5 | import { Github, Linkedin, Mail, FileText } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function Hero() {
+  8 |   const { name, role, summary, github, linkedin, email } = portfolioData.basics;
+
+The export Linkedin was not found in module [project]/.gemini/antigravity/scratch/suyash-portfolio/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx
+    ./.gemini/antigravity/scratch/suyash-portfolio/src/app/page.tsx
+
+
+    at <unknown> (./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1)
+    at <unknown> (./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1)
+    at <unknown> (./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1)
+    at <unknown> (./.gemini/antigravity/scratch/suyash-portfolio/src/components/Hero.tsx:5:1)
